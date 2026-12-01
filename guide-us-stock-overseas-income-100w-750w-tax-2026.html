@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-71C7MD759Q"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-71C7MD759Q');
+    document.addEventListener('click', function(e) {
+      var a = e.target.closest('a.cta-btn, a.btn, a.lead-cta');
+      if (a) {
+        gtag('event', 'outbound_monetize_click', {
+          link_url: a.href,
+          link_text: (a.textContent || '').trim()
+        });
+      }
+    });
+  </script>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>2026 美股複委託與海外所得課稅攻略：100 萬申報門檻 vs 750 萬免稅額、虧損互抵與最低稅負 20% 試算</title>
+  <meta name="description" content="依財政部 115 年度規定，一次搞懂美股複委託／海外券商／境外 ETF 的海外所得「100 萬計入門檻」與「750 萬基本所得額免稅額」、未實現獲利免申報、同年度海外交易損失互抵限制，以及為何國稅局不會自動帶入。" />
+  <link rel="canonical" href="https://jimmycmhsieh0801-cloud.github.io/guide-us-stock-overseas-income-100w-750w-tax-2026.html" />
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4296280593601685" crossorigin="anonymous"></script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "2026 美股複委託與海外所得課稅攻略：100 萬申報門檻 vs 750 萬免稅額、虧損互抵與最低稅負 20% 試算",
+    "datePublished": "2026-12-02",
+    "dateModified": "2026-12-02",
+    "author": { "@type": "Organization", "name": "台灣實用生活計算機工具箱" },
+    "inLanguage": "zh-Hant-TW"
+  }
+  </script>
+  <style>
+    :root { --bg:#f8fafc; --card:#fff; --text:#0f172a; --muted:#64748b; --border:#e2e8f0; --primary:#0284c7; --accent:#ea580c; --good:#059669; --warn:#d97706; }
+    * { box-sizing:border-box; }
+    body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans TC","Microsoft JhengHei",sans-serif; background:var(--bg); color:var(--text); line-height:1.8; }
+    .container { max-width:860px; margin:0 auto; padding:28px 16px 60px; }
+    .card { background:var(--card); border:1px solid var(--border); border-radius:14px; padding:26px; box-shadow:0 1px 3px rgba(15,23,42,0.04); margin-bottom:20px; }
+    .badge { display:inline-block; background:#e0f2fe; color:#0369a1; border:1px solid #bae6fd; font-size:0.8rem; font-weight:700; padding:3px 10px; border-radius:999px; margin-bottom:10px; }
+    h1 { font-size:1.68rem; line-height:1.35; margin:0 0 10px; }
+    h2 { font-size:1.25rem; margin:26px 0 10px; color:#0369a1; border-left:4px solid var(--primary); padding-left:10px; }
+    h3 { font-size:1.05rem; margin:18px 0 8px; color:#0f172a; }
+    p, li { font-size:0.96rem; color:#334155; }
+    .meta { font-size:0.85rem; color:var(--muted); margin-bottom:18px; }
+    .callout { background:#f0f9ff; border:1px solid #bae6fd; border-radius:10px; padding:14px 16px; margin:16px 0; }
+    .callout-warn { background:#fff7ed; border:1px solid #fed7aa; border-radius:10px; padding:14px 16px; margin:16px 0; }
+    table { width:100%; border-collapse:collapse; margin:14px 0; font-size:0.88rem; }
+    th, td { padding:9px 10px; border-bottom:1px solid var(--border); text-align:left; }
+    th { background:#f8fafc; color:#334155; font-weight:700; }
+    .num { text-align:right; font-variant-numeric:tabular-nums; }
+    .cta-box { background:linear-gradient(135deg,#f0f9ff 0%,#e0f2fe 100%); border:1px solid #7dd3fc; border-radius:12px; padding:18px; margin:20px 0; text-align:center; }
+    .btn { display:inline-block; padding:10px 18px; border-radius:8px; background:var(--primary); color:#fff; text-decoration:none; font-weight:700; font-size:0.95rem; margin:6px 6px 0; }
+    .btn-orange { background:var(--accent); }
+    footer { text-align:center; margin-top:28px; font-size:0.85rem; color:var(--muted); }
+    footer a { color:var(--primary); }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <article class="card">
+      <span class="badge">2026 美股與海外所得稅務攻略・100萬／750萬門檻</span>
+      <h1>2026 美股複委託與海外所得課稅攻略：100 萬申報門檻 vs 750 萬免稅額、虧損互抵與最低稅負 20% 試算</h1>
+      <div class="meta">發布日期：2026 年 12 月 02 日｜適用對象：美股複委託／海外券商投資人、境外基金與海外高收益 ETF 存股族</div>
+
+      <p>年底檢視今年買賣美股（如 NVDA、TSLA、VOO、QQQ）或境外基金賺了多少時，投資人最常被兩個數字搞混：「<strong>聽說海外所得超過 100 萬就要繳稅？還是要超過 750 萬才要繳？</strong>」依財政部現行「個人所得基本稅額條例（最低稅負制）」規定，<strong>100 萬是「是否須計入申報」的門檻，750 萬才是「是否真的要多繳稅」的免稅額</strong>！這篇一次幫你搞懂 3 道檢視關卡與虧損互抵限制。</p>
+
+      <div class="callout">
+        <strong>📌 30 秒搞懂海外所得 3 道檢視關卡（以「申報戶」為單位）：</strong><br />
+        • <strong>關卡 1：全戶全年海外所得 ＜ NT$ 100 萬元</strong> ➔ 免計入基本所得額、不用申報。<br />
+        • <strong>關卡 2：全戶全年海外所得 ≧ NT$ 100 萬元</strong> ➔ 必須「<strong>全數計入</strong>」基本所得額（不是只算超過 100 萬的差額），再與台灣綜合所得淨額等項目加總。<br />
+        • <strong>關卡 3：個人基本所得額 ≦ NT$ 750 萬元</strong> ➔ 完全免繳基本稅額！只有超過 750 萬的部分才會乘以 <strong>20%</strong> 計算基本稅額，再與原本一般綜所稅額比大小、補繳差額。
+      </div>
+
+      <h2>一、美股複委託／海外投資 3 種常見情境試算表</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>全戶全年情境假設</th>
+            <th class="num">海外已實現所得</th>
+            <th class="num">個人基本所得額</th>
+            <th>是否須申報與多繳基本稅額？</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td>台灣薪資淨額 120 萬＋美股賣出賺 80 萬</td><td class="num">80 萬元</td><td class="num">不計入（&lt; 100 萬）</td><td style="color:#059669;font-weight:700;">免申報海外所得、0 基本稅額</td></tr>
+          <tr><td>台灣薪資淨額 200 萬＋美股賣出賺 350 萬</td><td class="num">350 萬元</td><td class="num">550 萬元（≦ 750 萬）</td><td style="color:#0284c7;font-weight:700;">須主動填表申報，但 0 基本稅額</td></tr>
+          <tr><td>台灣薪資淨額 300 萬＋美股賣出賺 650 萬</td><td class="num">650 萬元</td><td class="num">950 萬元（超額 200 萬）</td><td>基本稅額 <code>(950-750)×20% = 40 萬</code>，與一般綜所稅比大小補差額</td></tr>
+        </tbody>
+      </table>
+
+      <div class="cta-box">
+        <div style="font-weight:700;font-size:1.05rem;color:#0369a1;margin-bottom:6px;">試算你的台灣綜合所得稅淨額，同時對比台股／ETF 交易手續費與節稅空間</div>
+        <p style="margin:0 0 10px;font-size:0.88rem;color:#334155;">先算清楚國內所得淨額離 750 萬還有多少空間，年底調節實現海外獲利更有依據</p>
+        <a class="btn" href="https://jimmycmhsieh0801-cloud.github.io/tw-income-tax-calc/">開啟 115 年度綜合所得稅試算 →</a>
+        <a class="btn btn-orange" href="https://jimmycmhsieh0801-cloud.github.io/tw-stock-fee-calc/">台股與 ETF 手續費折扣計算機 →</a>
+      </div>
+
+      <h2>二、美股投資人最容易踩雷的 3 個報稅地雷</h2>
+      <div class="callout-warn">
+        <strong>⚠️ 國稅局不會自動帶入海外所得，別誤踩這 3 個地雷：</strong><br />
+        1. <strong>只有「已實現」才算，帳面浮盈不算</strong>：只要年底前沒有賣出股票，帳面漲再多都屬於未實現獲利，不用計入當年海外所得；但配發到帳戶的「現金股利／利息」就算已實現。<br />
+        2. <strong>美股虧損只能抵「同年度海外財產交易所得」</strong>：今年賣出 A 檔美股虧 50 萬，只能拿來抵扣今年賣出 B 檔美股賺的價差；<strong>不能抵扣海外股利，也不能抵扣台灣薪資或台股股利，更不能留到明年抵</strong>！<br />
+        3. <strong>報稅系統不會自動顯示複委託獲利</strong>：用自然人憑證下載所得資料時完全看不到海外所得，但國稅局仍可透過金融資料交換與大數據查核。年底前可先向券商索取年度海外所得明細表核對。
+      </div>
+
+      <h2>三、常見問題 (FAQ)</h2>
+      <p><strong>Q1：美股配息或買賣賺的錢，會被扣台灣的「二代健保 2.11%」嗎？</strong><br />不會！美股／海外 ETF 屬於海外所得，不屬於台灣境內給付之 54C 股利所得，因此完全免扣台灣二代健保 2.11% 補充保費（但美股配息在美國當地通常會先被預扣 30% 股息稅）。</p>
+      <p><strong>Q2：如果錢一直放在美國海外券商帳戶沒有匯回台灣，就不算海外所得嗎？</strong><br />錯！稅法認定所得年度是看「<strong>海外股票賣出交割或股利實際入帳日</strong>」，與你有沒有把美金匯回台灣完全無關。只要當年度已實現且全戶超過 100 萬元門檻就應依法申報。</p>
+    </article>
+
+    <footer>
+      <p><a href="https://jimmycmhsieh0801-cloud.github.io/">🏠 回到 21 站台灣實用計算機工具總目錄</a> ｜ <a href="https://jimmycmhsieh0801-cloud.github.io/tw-income-tax-calc/">綜合所得稅試算</a> ｜ <a href="https://jimmycmhsieh0801-cloud.github.io/tw-stock-fee-calc/">台股 ETF 手續費試算</a> ｜ <a href="https://jimmycmhsieh0801-cloud.github.io/tw-nhi-supplement-calc/">二代健保 2.11% 試算</a> ｜ <a href="https://jimmycmhsieh0801-cloud.github.io/privacy.html">隱私權政策</a> ｜ <a href="https://jimmycmhsieh0801-cloud.github.io/about.html">關於本站</a></p>
+    </footer>
+  </div>
+</body>
+</html>
