@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-71C7MD759Q"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-71C7MD759Q');
+    document.addEventListener('click', function(e) {
+      var a = e.target.closest('a.cta-btn, a.btn, a.lead-cta');
+      if (a) {
+        gtag('event', 'outbound_monetize_click', {
+          link_url: a.href,
+          link_text: (a.textContent || '').trim()
+        });
+      }
+    });
+  </script>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>2026 勞保傷病給付全攻略：普通傷病 50%（限住院）vs 職災傷病 100%（通勤車禍也算！）第 4 日起實算</title>
+  <meta name="description" content="生病住院或上下班通勤車禍不能工作，勞保局可以領多少錢？一次搞懂 2026 勞保普通傷病給付 50%（僅限住院）與職災傷病給付第 1 年 100%、第 2 年 70%（門診也可領）的差異、3 天等待期（第 4 日起算）與特休全薪不重複請領規則。" />
+  <link rel="canonical" href="https://jimmycmhsieh0801-cloud.github.io/guide-labor-injury-sickness-benefit-50-vs-100pct-2026.html" />
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4296280593601685" crossorigin="anonymous"></script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "2026 勞保傷病給付全攻略：普通傷病 50%（限住院）vs 職災傷病 100%（通勤車禍也算！）第 4 日起實算",
+    "datePublished": "2026-12-04",
+    "dateModified": "2026-12-04",
+    "author": { "@type": "Organization", "name": "台灣實用生活計算機工具箱" },
+    "inLanguage": "zh-Hant-TW"
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "上下班通勤途中發生車禍，算職災傷病給付嗎？",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "算！在合理時間與路線上下班途中發生事故（無重大交通違規如酒駕、闖紅燈等排除事由），原則上屬於職業傷害，可適用職災傷病給付（第 1 年 100%、第 2 年 70%），且門診治療無法工作也能申請。"
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "普通傷病在家休養（只有門診）可以申請勞保傷病給付嗎？",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "不可以。勞保「普通傷病給付（50%）」依法僅限「住院診療」期間且不能工作、未能取得原有薪資時才可請領，出院後的門診休養天數不計入普通傷病給付。"
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "住院 10 天為什麼只能領 7 天的勞保傷病給付？",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "因為勞保與職災保險皆規定有 3 天等待期，傷病給付自不能工作的「第 4 日」起開始發給，因此住院或職災不能工作 10 天，實際計發天數為 10 − 3 ＝ 7 天。"
+        }
+      }
+    ]
+  }
+  </script>
+  <style>
+    :root { --bg:#f8fafc; --card:#fff; --text:#0f172a; --muted:#64748b; --border:#e2e8f0; --primary:#0284c7; --accent:#ea580c; --good:#059669; --warn:#d97706; }
+    * { box-sizing:border-box; }
+    body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans TC","Microsoft JhengHei",sans-serif; background:var(--bg); color:var(--text); line-height:1.8; }
+    .container { max-width:860px; margin:0 auto; padding:28px 16px 60px; }
+    .card { background:var(--card); border:1px solid var(--border); border-radius:14px; padding:26px; box-shadow:0 1px 3px rgba(15,23,42,0.04); margin-bottom:20px; }
+    .badge { display:inline-block; background:#e0f2fe; color:#0369a1; border:1px solid #bae6fd; font-size:0.8rem; font-weight:700; padding:3px 10px; border-radius:999px; margin-bottom:10px; }
+    h1 { font-size:1.68rem; line-height:1.35; margin:0 0 10px; }
+    h2 { font-size:1.25rem; margin:26px 0 10px; color:#0369a1; border-left:4px solid var(--primary); padding-left:10px; }
+    h3 { font-size:1.05rem; margin:18px 0 8px; color:#0f172a; }
+    p, li { font-size:0.96rem; color:#334155; }
+    .meta { font-size:0.85rem; color:var(--muted); margin-bottom:18px; }
+    .callout { background:#f0f9ff; border:1px solid #bae6fd; border-radius:10px; padding:14px 16px; margin:16px 0; }
+    .callout-warn { background:#fff7ed; border:1px solid #fed7aa; border-radius:10px; padding:14px 16px; margin:16px 0; }
+    .callout-good { background:#ecfdf5; border:1px solid #a7f3d0; border-radius:10px; padding:14px 16px; margin:16px 0; }
+    table { width:100%; border-collapse:collapse; margin:14px 0; font-size:0.88rem; }
+    th, td { padding:9px 10px; border-bottom:1px solid var(--border); text-align:left; }
+    th { background:#f8fafc; color:#334155; font-weight:700; }
+    .num { text-align:right; font-variant-numeric:tabular-nums; }
+    .cta-box { background:linear-gradient(135deg,#f0f9ff 0%,#e0f2fe 100%); border:1px solid #7dd3fc; border-radius:12px; padding:18px; margin:20px 0; text-align:center; }
+    .btn { display:inline-block; padding:10px 18px; border-radius:8px; background:var(--primary); color:#fff; text-decoration:none; font-weight:700; font-size:0.95rem; margin:6px 6px 0; }
+    .btn-orange { background:var(--accent); }
+    footer { text-align:center; margin-top:28px; font-size:0.85rem; color:var(--muted); }
+    footer a { color:var(--primary); }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="card">
+      <div class="badge">勞保權益與職災理賠實戰</div>
+      <h1>2026 勞保傷病給付全攻略：普通傷病 50%（限住院）vs 職災傷病 100%（通勤車禍也算！）第 4 日起實算</h1>
+      <div class="meta">更新日期：2026-12-04 ｜ 適用法規：勞工保險條例、勞工職業災害保險及保護法</div>
+
+      <p>許多勞工每個月都在繳勞保費，卻不知道萬一生病住院、或上下班途中出車禍無法上班時，只要符合條件，都可以直接向勞保局申請<strong>「傷病給付」</strong>來補貼薪資損失！但「普通生病」與「職業災害（含通勤事故）」在<strong>給付比例（50% vs 100%）</strong>與<strong>能不能門診請領</strong>上差距極大，這篇一次幫你比較清楚。</p>
+
+      <h2>一、普通傷病給付 vs 職災傷病給付：4 大差異一表看懂</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>比較項目</th>
+            <th>普通傷病給付</th>
+            <th>職災傷病給付（含通勤事故／職業病）</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>適用情境</strong></td>
+            <td>非工作相關（如一般生病開刀、假日出遊車禍）</td>
+            <td>工作場所事故、職業病、<strong>上下班合理通勤途中事故</strong></td>
+          </tr>
+          <tr>
+            <td><strong>給付比例</strong></td>
+            <td>平均日投保薪資 <strong>50%</strong></td>
+            <td>第 1 年 <strong>100%</strong>、第 2 年 <strong>70%</strong></td>
+          </tr>
+          <tr>
+            <td><strong>門診能否申請？</strong></td>
+            <td><strong>❌ 不行</strong>（僅限「住院診療」期間）</td>
+            <td><strong>✅ 可以</strong>（住院或門診治療期間皆可）</td>
+          </tr>
+          <tr>
+            <td><strong>最長請領期限</strong></td>
+            <td>最長 6 個月（事故前勞保年資滿 1 年以上者可再增給 6 個月，合計最長 <strong>1 年</strong>）</td>
+            <td>最長合計可領 <strong>2 年</strong></td>
+          </tr>
+        </tbody>
+      </table>
+
+      <h2>二、共同規則：為什麼都是「第 4 日」起算？</h2>
+      <p>無論是普通傷病或職災傷病，法規皆設有 <strong>3 天等待期</strong>，傷病給付自不能工作且符合治療條件的<strong>「第 4 日」</strong>起開始發給：</p>
+      <ul>
+        <li><strong>在保期間發生</strong>：必須在勞保或職災保險有效加保期間內發生傷病事故。</li>
+        <li><strong>正在治療中且不能工作</strong>：須有醫師診斷書證明確實不能工作。</li>
+        <li><strong>未能取得原有薪資</strong>：若休養期間公司仍發放全薪、或以全薪特休假抵充，則不能重複請領勞保傷病給付。</li>
+      </ul>
+
+      <div class="callout">
+        <strong>📌 實算範例（以月投保薪資 45,800 元、不能工作 10 天為例）：</strong><br />
+        平均日投保薪資 ＝ <code>45,800 ÷ 30 ＝ 1,526.67 元</code>；實際計發天數 ＝ <code>10 − 3（等待期）＝ 7 天</code>
+        <ul style="margin:8px 0 0 18px;">
+          <li><strong>普通傷病住院 10 天（50%）</strong>：<code>1,526.67 × 50% × 7 ＝ 約 5,343 元</code></li>
+          <li><strong>職災（或通勤車禍）休養 10 天（第 1 年 100%）</strong>：<code>1,526.67 × 100% × 7 ＝ 約 10,687 元</code></li>
+        </ul>
+      </div>
+
+      <div class="callout-warn">
+        <strong>⚠️ 通勤車禍最常踩的 2 個地雷：</strong><br />
+        1. <strong>別急著全部請「特休假」</strong>：請特休假領全薪會被認定為「已取得原有薪資」，無法再領職災傷病給付；應依規定申請公傷病假，由雇主補足工資與勞保給付差額。<br />
+        2. <strong>路線與違規審查</strong>：上下班須為合理日常路線（未私自繞道辦私事），且不可有酒駕、無照駕駛、闖紅燈等重大交通違規情事。
+      </div>
+
+      <div class="cta-box">
+        <strong>確認你的薪資折算基準與請假／資遣／勞退權益：</strong><br />
+        <a class="btn" href="https://jimmycmhsieh0801-cloud.github.io/tw-overtime-calc/">👉 2026 加班費與日薪／時薪試算</a>
+        <a class="btn btn-orange" href="https://jimmycmhsieh0801-cloud.github.io/tw-severance-calc/">資遣費與特休折現計算機 →</a>
+      </div>
+
+      <h2>三、常見問題 FAQ</h2>
+      <h3>Q1：請領勞保傷病給付有時間限制嗎？</h3>
+      <p>有！依規定請領傷病給付的請求權時效為 <strong>5 年</strong>，自得請領之日起算，逾期未申請將喪失請領權利。</p>
+
+      <h3>Q2：領完傷病給付會影響未來的勞保老年給付嗎？</h3>
+      <p>不會！請領普通傷病或職災傷病給付，完全不會扣減你的勞保年資，也不會影響未來 65 歲請領勞保老年給付的權益。</p>
+
+      <div class="cta-box">
+        <a class="btn" href="https://jimmycmhsieh0801-cloud.github.io/guide-unemployment-benefit-60-80pct-early-reemployment-50pct-2026.html">失業給付 60%～80% 攻略 →</a>
+        <a class="btn btn-orange" href="https://jimmycmhsieh0801-cloud.github.io/">回到台灣實用計算機總覽</a>
+      </div>
+    </div>
+
+    <footer>
+      <p>免責聲明：本攻略依據現行勞工保險條例與勞工職業災害保險及保護法公開標準整理，實際給付天數與金額以勞動部勞工保險局審核結果為準。</p>
+      <p><a href="https://jimmycmhsieh0801-cloud.github.io/">首頁</a> ｜ <a href="https://jimmycmhsieh0801-cloud.github.io/about.html">關於我們</a> ｜ <a href="https://jimmycmhsieh0801-cloud.github.io/privacy.html">隱私權政策</a></p>
+    </footer>
+  </div>
+</body>
+</html>
