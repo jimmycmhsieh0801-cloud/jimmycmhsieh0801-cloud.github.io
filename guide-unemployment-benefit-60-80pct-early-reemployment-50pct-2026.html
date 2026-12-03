@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-71C7MD759Q"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-71C7MD759Q');
+    document.addEventListener('click', function(e) {
+      var a = e.target.closest('a.cta-btn, a.btn, a.lead-cta');
+      if (a) {
+        gtag('event', 'outbound_monetize_click', {
+          link_url: a.href,
+          link_text: (a.textContent || '').trim()
+        });
+      }
+    });
+  </script>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>2026 就業保險失業給付（60%～80%）＋提早就業獎助津貼 50% 全攻略：勞保年資不會歸零！</title>
+  <meta name="description" content="非自願離職必看！一次搞懂 2026 就業保險失業給付 60%（有扶養眷屬最高加給至 80%）、領滿後「勞保年資絕對不會歸零，僅重算就保年資」、兼職打工 80% 扣除門檻，以及提早就業滿 3 個月一次領回剩餘給付 50% 的完整條件與試算範例。" />
+  <link rel="canonical" href="https://jimmycmhsieh0801-cloud.github.io/guide-unemployment-benefit-60-80pct-early-reemployment-50pct-2026.html" />
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4296280593601685" crossorigin="anonymous"></script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "2026 就業保險失業給付（60%～80%）＋提早就業獎助津貼 50% 全攻略：勞保年資不會歸零！",
+    "datePublished": "2026-12-03",
+    "dateModified": "2026-12-03",
+    "author": { "@type": "Organization", "name": "台灣實用生活計算機工具箱" },
+    "inLanguage": "zh-Hant-TW"
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "領失業給付會讓勞保年資歸零嗎？",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "不會！領滿失業給付只會歸零重算「就業保險年資」（影響未來再次申請失業給付的條件），勞工保險（勞保）老年給付與退休年資完全不受影響、絕對不會歸零。"
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "提早就業獎助津貼 50% 怎麼領？一定要在同一家新公司滿 3 個月嗎？",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "在失業給付請領期限屆滿前受僱工作並參加就業保險滿 3 個月以上，即可一次領取尚未請領之失業給付金額的 50%。該 3 個月就保年資不限同一家公司（可跨公司累計），但不可回到原離職公司復職。"
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "領失業給付期間可以兼職打工嗎？",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "可以，但每月工作收入不可超過基本工資。且「每月工作收入＋失業給付」總額若超過離職退保前 6 個月平均月投保薪資的 80%，超過部分會從失業給付中扣除（總額低於基本工資者不在此限）。"
+        }
+      }
+    ]
+  }
+  </script>
+  <style>
+    :root { --bg:#f8fafc; --card:#fff; --text:#0f172a; --muted:#64748b; --border:#e2e8f0; --primary:#0284c7; --accent:#ea580c; --good:#059669; --warn:#d97706; }
+    * { box-sizing:border-box; }
+    body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans TC","Microsoft JhengHei",sans-serif; background:var(--bg); color:var(--text); line-height:1.8; }
+    .container { max-width:860px; margin:0 auto; padding:28px 16px 60px; }
+    .card { background:var(--card); border:1px solid var(--border); border-radius:14px; padding:26px; box-shadow:0 1px 3px rgba(15,23,42,0.04); margin-bottom:20px; }
+    .badge { display:inline-block; background:#e0f2fe; color:#0369a1; border:1px solid #bae6fd; font-size:0.8rem; font-weight:700; padding:3px 10px; border-radius:999px; margin-bottom:10px; }
+    h1 { font-size:1.68rem; line-height:1.35; margin:0 0 10px; }
+    h2 { font-size:1.25rem; margin:26px 0 10px; color:#0369a1; border-left:4px solid var(--primary); padding-left:10px; }
+    h3 { font-size:1.05rem; margin:18px 0 8px; color:#0f172a; }
+    p, li { font-size:0.96rem; color:#334155; }
+    .meta { font-size:0.85rem; color:var(--muted); margin-bottom:18px; }
+    .callout { background:#f0f9ff; border:1px solid #bae6fd; border-radius:10px; padding:14px 16px; margin:16px 0; }
+    .callout-warn { background:#fff7ed; border:1px solid #fed7aa; border-radius:10px; padding:14px 16px; margin:16px 0; }
+    .callout-good { background:#ecfdf5; border:1px solid #a7f3d0; border-radius:10px; padding:14px 16px; margin:16px 0; }
+    table { width:100%; border-collapse:collapse; margin:14px 0; font-size:0.88rem; }
+    th, td { padding:9px 10px; border-bottom:1px solid var(--border); text-align:left; }
+    th { background:#f8fafc; color:#334155; font-weight:700; }
+    .num { text-align:right; font-variant-numeric:tabular-nums; }
+    .cta-box { background:linear-gradient(135deg,#f0f9ff 0%,#e0f2fe 100%); border:1px solid #7dd3fc; border-radius:12px; padding:18px; margin:20px 0; text-align:center; }
+    .btn { display:inline-block; padding:10px 18px; border-radius:8px; background:var(--primary); color:#fff; text-decoration:none; font-weight:700; font-size:0.95rem; margin:6px 6px 0; }
+    .btn-orange { background:var(--accent); }
+    footer { text-align:center; margin-top:28px; font-size:0.85rem; color:var(--muted); }
+    footer a { color:var(--primary); }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="card">
+      <div class="badge">勞資權益與就業保險實戰攻略</div>
+      <h1>2026 就業保險失業給付（60%～80%）＋提早就業獎助津貼 50% 全攻略：勞保年資不會歸零！</h1>
+      <div class="meta">更新日期：2026-12-03 ｜ 適用法規：就業保險法、勞保局最新給付認定標準</div>
+
+      <p>遭遇公司資遣、裁員或倒閉等「非自願離職」時，除了依勞基法向雇主請領<strong>資遣費</strong>與<strong>預告工資</strong>外，別忘了向公立就業服務機構與勞保局申請<strong>就業保險「失業給付」</strong>！但網路上常流傳「領失業給付會害勞保退休金年資歸零」、「打工會被取消全部給付」等錯誤說法，導致許多勞工白白放棄數十萬元的合法保障。</p>
+
+      <div class="callout-good">
+        <strong>✅ 一句話先破除最大迷思：</strong><br />
+        領滿失業給付<strong>只會重新起算「就業保險年資」</strong>（影響未來若再次被資遣時的請領條件），<strong>「勞保年資」（老年給付／勞保退休金）絕對不會歸零！</strong>
+      </div>
+
+      <h2>一、失業給付 60% 怎麼算？有扶養眷屬最高領到 80%</h2>
+      <p>依《就業保險法》規定，非自願離職退保當日前 3 年內，保險年資合計滿 1 年以上，並向公立就業服務機構辦理求職登記及失業認定後，可按「離職退保當月起前 6 個月平均月投保薪資」的 <strong>60%</strong> 按月發給失業給付，最長發給 <strong>6 個月</strong>（離職退保時年滿 45 歲或領有身心障礙證明者，最長發給 9 個月）。</p>
+      <p>若申請人有<strong>受其扶養之無工作收入配偶、未成年子女或身心障礙子女</strong>，每多 1 人加給 <strong>10%</strong>，最多加給 20%（合計最高 <strong>80%</strong>）：</p>
+
+      <table>
+        <thead>
+          <tr>
+            <th>受扶養眷屬人數</th>
+            <th>給付比例</th>
+            <th class="num">以月投保薪資 45,800 元試算（每月）</th>
+            <th class="num">領滿 6 個月總額</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>0 人（無受扶養眷屬）</td>
+            <td>60%</td>
+            <td class="num">27,480 元</td>
+            <td class="num">164,880 元</td>
+          </tr>
+          <tr>
+            <td>1 人</td>
+            <td>70%</td>
+            <td class="num">32,060 元</td>
+            <td class="num">192,360 元</td>
+          </tr>
+          <tr>
+            <td>2 人以上</td>
+            <td>80%（上限）</td>
+            <td class="num">36,640 元</td>
+            <td class="num">219,840 元</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <div class="cta-box">
+        <strong>先算清楚雇主該給多少資遣費與特休折現，再開立非自願離職證明！</strong><br />
+        <a class="btn" href="https://jimmycmhsieh0801-cloud.github.io/tw-severance-calc/">👉 2026 資遣費＋預告工資＋特休折現計算機</a>
+        <a class="btn btn-orange" href="https://jimmycmhsieh0801-cloud.github.io/tw-overtime-calc/">加班費與時薪實算 →</a>
+      </div>
+
+      <h2>二、提早就業獎助津貼 50%：滿 3 個月就保一次領回一半！</h2>
+      <p>很多人擔心「如果我只領了 1 個月失業給付就找到新工作，剩下 5 個月是不是虧大了？」其實就業保險設有<strong>「提早就業獎助津貼」</strong>鼓勵勞工儘快重返職場：</p>
+      <ul>
+        <li><strong>請領條件 1</strong>：符合失業給付請領條件（已領過至少 1 次失業給付，且在 6 個月／9 個月請領期限屆滿前受僱工作）。</li>
+        <li><strong>請領條件 2</strong>：於新職場參加就業保險合計滿 <strong>3 個月以上</strong>（<strong>不限同一家公司</strong>，若中間換過工作亦可累計就保年資）。</li>
+        <li><strong>重要排除條款</strong>：<strong>不可回到原離職投保單位復職</strong>（避免假離職真套利）。</li>
+        <li><strong>發給金額</strong>：一次發給「尚未請領之失業給付金額」的 <strong>50%</strong>。</li>
+      </ul>
+
+      <div class="callout">
+        <strong>📌 實算舉例：</strong><br />
+        小陳離職前 6 個月平均投保薪資為 45,800 元（無扶養眷屬，每月失業給付 27,480 元）。他領完第 1 個月失業給付後就找到新工作，並在新公司加保就業保險滿 3 個月。此時他還剩 5 個月未領，總計 27,480 × 5 ＝ 137,400 元，可向勞保局申請一次領取 50% 獎助金＝ <strong>68,700 元</strong>！
+      </div>
+
+      <h2>三、領失業給付期間可以兼職打工嗎？超過 80% 才會扣</h2>
+      <p>等待面試或空窗期期間，若想接案或短期兼職打工，並不會馬上喪失請領資格，但必須誠實向就業服務機構申報工作收入，並遵守兩道紅線：</p>
+      <ol>
+        <li><strong>單月收入上限</strong>：每月工作收入不可超過當年度<strong>基本工資</strong>（若超過基本工資，當月視為已就業，不可請領該月失業給付）。</li>
+        <li><strong>80% 合併扣除規則</strong>：若「當月工作收入 ＋ 當月失業給付」總額超過「離職退保前 6 個月平均月投保薪資的 <strong>80%</strong>」，<strong>超過的部分會從失業給付中扣除</strong>（但若兩者相加仍低於基本工資者，不予扣除）。</li>
+      </ol>
+
+      <div class="callout-warn">
+        <strong>⚠️ 實務提醒：千萬不要漏報打工收入！</strong><br />
+        只要雇主有幫你申報勞保、就保、職災保險或申報薪資所得，勞保局系統皆可勾稽比對。申請失業認定時務必主動填寫兼職天數與收入，才不會被認定為溢領而須全額繳回。
+      </div>
+
+      <h2>四、為什麼大家老是誤會「勞保年資會歸零」？</h2>
+      <p>這個誤會源自於「勞保」與「就保」在薪資單上常常被混在一起看，但兩者在法律上是兩張完全不同的保單：</p>
+      <table>
+        <thead>
+          <tr>
+            <th>保險項目</th>
+            <th>保障內容</th>
+            <th>領滿失業給付後的影響</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>就業保險（就保）</strong></td>
+            <td>失業給付、提早就業獎助津貼、職訓生活津貼、育嬰留職停薪津貼</td>
+            <td><strong>就保年資重新起算</strong>（下次要再重累積滿 1 年才可再申請失業給付）</td>
+          </tr>
+          <tr>
+            <td><strong>勞工保險（勞保）</strong></td>
+            <td>老年給付（勞保退休金）、生育、傷病、失能、死亡給付</td>
+            <td><strong>完全不受影響，年資絕對不會歸零！</strong></td>
+          </tr>
+        </tbody>
+      </table>
+
+      <h2>五、常見問題 FAQ</h2>
+      <h3>Q1：自願離職或簽了自願離職書，還能領失業給付嗎？</h3>
+      <p>原則上只有「非自願離職」（如勞基法第 11 條資遣、第 14 條雇主違法勞工終止契約、定期契約屆滿逾 1 個月未再就職且原契約滿 6 個月以上）才能請領。因此若公司要求你「自己寫離職單」卻沒給資遣費與非自願離職證明，千萬別輕易簽字。</p>
+
+      <h3>Q2：領完失業給付後如果自己創業或接案，健保怎麼辦？</h3>
+      <p>失業期間或轉為自由接案者，健保可依附配偶或直系親屬（眷屬投保），或在戶籍地公所加保；若接案單筆執行業務所得或兼職薪資達門檻，也別忘了先試算是否會被扣繳二代健保補充保費。</p>
+
+      <div class="cta-box">
+        <strong>轉職、接案、領獎金必備財務試算工具：</strong><br />
+        <a class="btn" href="https://jimmycmhsieh0801-cloud.github.io/tw-nhi-supplement-calc/">二代健保補充保費試算 →</a>
+        <a class="btn btn-orange" href="https://jimmycmhsieh0801-cloud.github.io/">回到台灣實用計算機總覽</a>
+      </div>
+    </div>
+
+    <footer>
+      <p>免責聲明：本攻略依據現行就業保險法與勞保局公開給付認定規則整理，實際核發金額與資格仍以勞動部勞工保險局及各地公立就業服務機構審核結果為準。</p>
+      <p><a href="https://jimmycmhsieh0801-cloud.github.io/">首頁</a> ｜ <a href="https://jimmycmhsieh0801-cloud.github.io/about.html">關於我們</a> ｜ <a href="https://jimmycmhsieh0801-cloud.github.io/privacy.html">隱私權政策</a></p>
+    </footer>
+  </div>
+</body>
+</html>
