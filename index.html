@@ -295,8 +295,22 @@
 
 
     <section style="background:#fff;border:1px solid #e2e8f0;border-radius:14px;padding:18px 20px;margin-top:26px;">
-      <h2 style="font-size:1.15rem;margin:0 0 10px;">📚 2026 深度實戰攻略專題（最新法規／費率解析）</h2>
-      <ul style="margin:0;padding-left:20px;line-height:1.9;font-size:0.94rem;">
+      <div style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px;margin-bottom:12px;">
+        <h2 style="font-size:1.15rem;margin:0;">📚 2026 深度實戰攻略專題（共 49 篇最新法規／費率解析）</h2>
+        <span id="guideCount" style="font-size:0.85rem;color:#64748b;font-weight:600;">顯示 49 / 49 篇</span>
+      </div>
+      <div style="display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:14px;">
+        <input id="guideSearch" type="search" placeholder="🔍 搜尋攻略關鍵字（如：失業給付、契稅、股利、勞退）..." oninput="filterGuides()" style="flex:1 1 240px;padding:8px 12px;border:1px solid #cbd5e1;border-radius:8px;font-size:0.9rem;outline:none;" />
+        <div id="guideTabs" style="display:flex;flex-wrap:wrap;gap:6px;">
+          <button type="button" data-cat="all" onclick="setGuideCat('all',this)" style="padding:6px 11px;border-radius:999px;border:1px solid #0284c7;background:#0284c7;color:#fff;font-size:0.82rem;font-weight:700;cursor:pointer;">全部</button>
+          <button type="button" data-cat="labor" onclick="setGuideCat('labor',this)" style="padding:6px 11px;border-radius:999px;border:1px solid #cbd5e1;background:#f8fafc;color:#334155;font-size:0.82rem;font-weight:700;cursor:pointer;">勞資／退休</button>
+          <button type="button" data-cat="tax" onclick="setGuideCat('tax',this)" style="padding:6px 11px;border-radius:999px;border:1px solid #cbd5e1;background:#f8fafc;color:#334155;font-size:0.82rem;font-weight:700;cursor:pointer;">稅務／股利／存款</button>
+          <button type="button" data-cat="house" onclick="setGuideCat('house',this)" style="padding:6px 11px;border-radius:999px;border:1px solid #cbd5e1;background:#f8fafc;color:#334155;font-size:0.82rem;font-weight:700;cursor:pointer;">房貸／買房／租屋</button>
+          <button type="button" data-cat="ecom" onclick="setGuideCat('ecom',this)" style="padding:6px 11px;border-radius:999px;border:1px solid #cbd5e1;background:#f8fafc;color:#334155;font-size:0.82rem;font-weight:700;cursor:pointer;">電商／網購</button>
+          <button type="button" data-cat="life" onclick="setGuideCat('life',this)" style="padding:6px 11px;border-radius:999px;border:1px solid #cbd5e1;background:#f8fafc;color:#334155;font-size:0.82rem;font-weight:700;cursor:pointer;">生活／家電／寵物</button>
+        </div>
+      </div>
+      <ul id="guideList" style="margin:0;padding-left:20px;line-height:1.9;font-size:0.94rem;">
         <li><a href="https://jimmycmhsieh0801-cloud.github.io/guide-shopee-1211-fee-65-vs-65pct.html" style="color:#0284c7;font-weight:700;text-decoration:none;">2026/12/11 蝦皮免運調漲 6.5% vs 65 元怎麼選？客單價 1,000 元分水嶺與不賠錢定價公式全攻略 →</a></li>
         <li><a href="https://jimmycmhsieh0801-cloud.github.io/guide-nhi-211-etf-dividend-split.html" style="color:#0284c7;font-weight:700;text-decoration:none;">2026 二代健保補充保費 2.11% 股利與年終獎金怎麼避？單筆 2 萬元懸崖實算與 ETF 合法拆領攻略 →</a></li>
         <li><a href="https://jimmycmhsieh0801-cloud.github.io/guide-severance-unemployment-leave-2026.html" style="color:#0284c7;font-weight:700;text-decoration:none;">2026 被資遣權益全攻略：勞退新制資遣費、預告工資、特休折現與失業給付 60%~80% 一次算清 →</a></li>
@@ -353,5 +367,44 @@
       <p>© 2026 台灣實用生活計算機工具箱 | 持續新增更多實用試算工具中 ｜ <a href="https://jimmycmhsieh0801-cloud.github.io/privacy.html">隱私權政策</a> ｜ <a href="https://jimmycmhsieh0801-cloud.github.io/about.html">關於本站</a></p>
     </footer>
   </div>
+  <script>
+    (function(){
+      var currentCat = 'all';
+      var catKeywords = {
+        labor: ['勞保','勞退','資遣','失業','加班','最低工資','特休','年終','國民年金','傷病','育嬰','國定假日'],
+        tax: ['所得稅','健保','股利','台股','當沖','美股','高利活存','定存','利息','長照'],
+        house: ['房貸','青安','租屋','買房','重購退稅','契稅'],
+        ecom: ['蝦皮','網拍','海外網購','關稅'],
+        life: ['電費','行動電源','汽機車','電動車','育兒','冷氣','熱水器','網路線','tdee','養貓','家貓','ups','咖啡','連假','家電']
+      };
+      window.setGuideCat = function(cat, btn) {
+        currentCat = cat;
+        var btns = document.querySelectorAll('#guideTabs button');
+        for (var i = 0; i < btns.length; i++) {
+          var active = btns[i] === btn;
+          btns[i].style.background = active ? '#0284c7' : '#f8fafc';
+          btns[i].style.color = active ? '#fff' : '#334155';
+          btns[i].style.borderColor = active ? '#0284c7' : '#cbd5e1';
+        }
+        window.filterGuides();
+      };
+      window.filterGuides = function() {
+        var q = (document.getElementById('guideSearch').value || '').trim().toLowerCase();
+        var items = document.querySelectorAll('#guideList li');
+        var shown = 0;
+        var kws = catKeywords[currentCat] || [];
+        for (var i = 0; i < items.length; i++) {
+          var txt = (items[i].textContent || '').toLowerCase();
+          var catOk = currentCat === 'all' || kws.some(function(k){ return txt.indexOf(k) !== -1; });
+          var qOk = !q || txt.indexOf(q) !== -1;
+          var vis = catOk && qOk;
+          items[i].style.display = vis ? '' : 'none';
+          if (vis) shown++;
+        }
+        var cEl = document.getElementById('guideCount');
+        if (cEl) cEl.textContent = '顯示 ' + shown + ' / ' + items.length + ' 篇';
+      };
+    })();
+  </script>
 </body>
 </html>
