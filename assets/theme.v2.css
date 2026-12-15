@@ -364,6 +364,11 @@ body.tw-ui-v2 {
 body.tw-ui-v2.tw-ui-article .container {
   max-width: 780px;
 }
+body.tw-ui-v2.tw-ui-article table {
+  display: block;
+  overflow-x: auto;
+  max-width: 100%;
+}
 body.tw-ui-v2 .card {
   border-radius: 10px;
   border: 1px solid var(--tw-border);
