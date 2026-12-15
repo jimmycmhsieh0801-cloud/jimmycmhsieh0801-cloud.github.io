@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex, nofollow" />
+  <title>SEO Watchdog 每日戰情室｜D2</title>
+  <style>
+    :root { --bg:#0f172a; --card:#1e293b; --text:#f8fafc; --muted:#94a3b8; --border:#334155; --accent:#38bdf8; --ok:#10b981; --warn:#f59e0b; --err:#ef4444; }
+    * { box-sizing:border-box; }
+    body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans TC",sans-serif; background:var(--bg); color:var(--text); line-height:1.6; }
+    .wrap { max-width:960px; margin:0 auto; padding:18px 14px 48px; }
+    header { display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:10px; margin-bottom:16px; }
+    h1 { font-size:1.35rem; margin:0; }
+    .sub { font-size:0.8rem; color:var(--muted); }
+    .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); gap:12px; margin-bottom:16px; }
+    .card { background:var(--card); border:1px solid var(--border); border-radius:12px; padding:14px 16px; }
+    .card h2 { font-size:1rem; margin:0 0 10px; color:var(--accent); }
+    .kpi-label { font-size:0.8rem; color:var(--muted); }
+    .kpi-val { font-size:1.65rem; font-weight:800; margin:4px 0; display:flex; align-items:baseline; gap:8px; }
+    .diff { font-size:0.78rem; padding:2px 6px; border-radius:999px; font-weight:700; }
+    .diff.up { background:rgba(16,185,129,.2); color:#34d399; }
+    .diff.down { background:rgba(239,68,68,.2); color:#f87171; }
+    .diff.flat { background:rgba(148,163,184,.18); color:#cbd5e1; }
+    .badge { display:inline-block; padding:2px 8px; border-radius:999px; font-size:0.76rem; font-weight:700; }
+    .badge-ok { background:rgba(16,185,129,.2); color:#34d399; border:1px solid rgba(16,185,129,.4); }
+    .badge-warn { background:rgba(245,158,11,.2); color:#fbbf24; border:1px solid rgba(245,158,11,.4); }
+    .badge-err { background:rgba(239,68,68,.2); color:#f87171; border:1px solid rgba(239,68,68,.4); }
+    .badge-pending { background:rgba(56,189,248,.16); color:#7dd3fc; border:1px solid rgba(56,189,248,.35); }
+    .bar { height:8px; background:#0f172a; border-radius:999px; overflow:hidden; margin-top:6px; }
+    .bar > div { height:100%; background:linear-gradient(90deg,#0284c7,#10b981); width:30%; }
+    .goal-row { display:flex; justify-content:space-between; align-items:center; padding:8px 0; border-bottom:1px solid var(--border); }
+    .goal-row:last-child { border-bottom:none; }
+    .tbl-wrap { overflow-x:auto; }
+    table { width:100%; border-collapse:collapse; font-size:0.86rem; }
+    th, td { padding:8px 6px; border-bottom:1px solid var(--border); text-align:left; vertical-align:top; }
+    th { color:var(--muted); font-weight:600; font-size:0.78rem; }
+    .num { text-align:right; font-variant-numeric:tabular-nums; white-space:nowrap; }
+    code { background:#0f172a; padding:2px 5px; border-radius:4px; font-size:0.8rem; color:#e2e8f0; }
+    .sec { margin-bottom:16px; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div>
+        <h1>📊 SEO Watchdog 每日戰情室（D2）</h1>
+        <div class="sub">基準日：2026-12-14 ｜ 最後更新：2026-12-15T09:02:23 ｜ Sitemap：<span class="badge badge-warn">尚未下載 (N/A)</span></div>
+      </div>
+      <span class="badge badge-pending">閘門：RUNNING_D1_D6</span>
+    </header>
+
+    <div class="grid">
+      <div class="card">
+        <div class="kpi-label">近 7 天自然曝光</div>
+        <div class="kpi-val">46 <span class="diff up">+4</span></div>
+        <div class="sub">近 7 天點擊：0 <span class="diff flat">0</span></div>
+      </div>
+      <div class="card">
+        <div class="kpi-label">蝦皮雙頁累計曝光（28天）</div>
+        <div class="kpi-val">50 <span class="diff up">+7</span></div>
+        <div class="sub">累計點擊：0（D7 目標 ≥ 3）</div>
+      </div>
+      <div class="card">
+        <div class="kpi-label">10 頁抽查收錄進度</div>
+        <div class="kpi-val">3 / 10</div>
+        <div class="bar"><div></div></div>
+        <div class="sub">D7 解凍目標：≥ 5 / 10</div>
+      </div>
+      <div class="card">
+        <div class="kpi-label">站內時效與系統健康</div>
+        <div class="kpi-val">正常</div>
+        <div class="sub">過期警示：0 筆｜有曝光頁：3</div>
+      </div>
+    </div>
+
+    <div class="card sec">
+      <h2>📅 每日差異追蹤（Daily Diff）</h2>
+      <div class="tbl-wrap">
+        <table>
+          <thead><tr><th>天數</th><th class="num">7天曝光</th><th class="num">蝦皮曝光</th><th class="num">7天點擊</th><th class="num">收錄抽查</th><th>執行狀態</th></tr></thead>
+          <tbody><tr><td><strong>D2</strong><div class='sub'>2026-12-15</div></td><td class='num'>46 <span class="diff up">+4</span></td><td class='num'>50 <span class="diff up">+7</span></td><td class='num'>0 <span class="diff flat">0</span></td><td class='num'>3/10</td><td><span class="badge badge-ok">成功</span><div class='sub'>日常監控</div></td></tr><tr><td><strong>D1</strong><div class='sub'>2026-12-14</div></td><td class='num'>42 <span class="diff flat">基準</span></td><td class='num'>43 <span class="diff flat">基準</span></td><td class='num'>0 <span class="diff flat">基準</span></td><td class='num'>3/10</td><td><span class="badge badge-ok">成功</span><div class='sub'>日常監控</div></td></tr></tbody>
+        </table>
+      </div>
+    </div>
+
+    <div class="card sec">
+      <h2>🎯 D7 / D14 目標達成檢核</h2>
+      <div class="goal-row"><div><strong>目標 1：10 頁抽查收錄 ≥ 5 頁</strong><div class="sub">目前：3/10 頁</div></div><span class="badge badge-pending">追蹤中</span></div>
+      <div class="goal-row"><div><strong>目標 2：全站有曝光頁數 ≥ 15 頁</strong><div class="sub">目前：3 頁</div></div><span class="badge badge-pending">追蹤中</span></div>
+      <div class="goal-row"><div><strong>目標 3：蝦皮雙頁累計點擊 ≥ 3 次</strong><div class="sub">目前：0 次</div></div><span class="badge badge-pending">追蹤中</span></div>
+      <div class="goal-row"><div><strong>目標 4：全站 58 頁法規年份 0 過期</strong><div class="sub">目前：0 筆過期</div></div><span class="badge badge-ok">已達標</span></div>
+    </div>
+
+    <div class="grid">
+      <div class="card">
+        <h2>📈 有曝光頁面（28天）</h2>
+        <div class="tbl-wrap"><table><thead><tr><th>頁面</th><th class="num">曝光</th><th class="num">點擊</th><th class="num">排名</th></tr></thead><tbody><tr><td><code>/</code></td><td class='num'>1</td><td class='num'>0</td><td class='num'>1.0</td></tr><tr><td><code>/guide-shopee-1211-fee-65-vs-65pct.html</code></td><td class='num'>43</td><td class='num'>0</td><td class='num'>8.5</td></tr><tr><td><code>/tw-ecommerce-margin-calc/</code></td><td class='num'>7</td><td class='num'>0</td><td class='num'>28.7</td></tr></tbody></table></div>
+      </div>
+      <div class="card">
+        <h2>🔍 上榜關鍵字</h2>
+        <div class="tbl-wrap"><table><thead><tr><th>關鍵字</th><th class="num">曝光</th><th class="num">點擊</th><th class="num">排名</th></tr></thead><tbody><tr><td><strong>蝦皮 手續費</strong></td><td class='num'>2</td><td class='num'>0</td><td class='num'>8.0</td></tr><tr><td><strong>蝦皮手續費試算2026</strong></td><td class='num'>1</td><td class='num'>0</td><td class='num'>72.0</td></tr><tr><td><strong>蝦皮手續費試算表</strong></td><td class='num'>1</td><td class='num'>0</td><td class='num'>83.0</td></tr><tr><td><strong>蝦皮抽成</strong></td><td class='num'>1</td><td class='num'>0</td><td class='num'>7.0</td></tr></tbody></table></div>
+      </div>
+    </div>
+
+    <div class="card sec">
+      <h2>🧭 10 頁 URL Inspection 實況</h2>
+      <div class="tbl-wrap"><table><thead><tr><th>頁面路徑</th><th>狀態</th><th>Google 索引原因</th><th class="num">最後爬行</th></tr></thead><tbody><tr><td><code>/</code></td><td><span class="badge badge-ok">已收錄</span></td><td>已提交並建立索引</td><td class='num'>2026-12-05</td></tr><tr><td><code>/guide-shopee-1211-fee-65-vs-65pct.html</code></td><td><span class="badge badge-ok">已收錄</span></td><td>已提交並建立索引</td><td class='num'>2026-12-01</td></tr><tr><td><code>/tw-ecommerce-margin-calc/</code></td><td><span class="badge badge-ok">已收錄</span></td><td>已提交並建立索引</td><td class='num'>2026-12-01</td></tr><tr><td><code>/tw-mortgage-calc/</code></td><td><span class="badge badge-pending">未收錄</span></td><td>Google 無法辨識的網址</td><td class='num'>無</td></tr><tr><td><code>/tw-income-tax-calc/</code></td><td><span class="badge badge-pending">未收錄</span></td><td>Google 無法辨識的網址</td><td class='num'>無</td></tr><tr><td><code>/tw-labor-pension-calc/</code></td><td><span class="badge badge-pending">未收錄</span></td><td>Google 無法辨識的網址</td><td class='num'>無</td></tr><tr><td><code>/guide-mortgage-grace-period-40yr-2026.html</code></td><td><span class="badge badge-pending">未收錄</span></td><td>Google 無法辨識的網址</td><td class='num'>無</td></tr><tr><td><code>/guide-income-tax-115-pension-save-2026.html</code></td><td><span class="badge badge-pending">未收錄</span></td><td>Google 無法辨識的網址</td><td class='num'>無</td></tr><tr><td><code>/guide-labor-pension-6pct-vs-etf-2026.html</code></td><td><span class="badge badge-pending">未收錄</span></td><td>Google 無法辨識的網址</td><td class='num'>無</td></tr><tr><td><code>/guide-nhi-211-etf-dividend-split.html</code></td><td><span class="badge badge-pending">未收錄</span></td><td>Google 無法辨識的網址</td><td class='num'>無</td></tr></tbody></table></div>
+    </div>
+  </div>
+</body>
+</html>
