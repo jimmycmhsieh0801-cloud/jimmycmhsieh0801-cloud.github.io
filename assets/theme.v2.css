@@ -459,3 +459,127 @@ body.tw-ui-v2 .card {
   .tw-ui-hero-v2 h1 { font-size: 1.4rem; }
   .tw-ui-feat-grid { grid-template-columns: 1fr; }
 }
+
+/* === v3 Visual Anchors: Inline SVG Micro-Charts & KPI Split Cards === */
+.tw-ui-svg-box {
+  margin-top: 12px;
+  padding: 10px 12px;
+  background: #f8fafc;
+  border: 1px solid var(--tw-border);
+  border-radius: 8px;
+}
+.tw-ui-svg-box svg {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+.tw-ui-svg-cap {
+  font-size: 0.76rem;
+  color: var(--tw-subtle);
+  margin-top: 6px;
+  font-variant-numeric: tabular-nums;
+}
+
+/* Guide Page: 3-Second KPI Split Decision Cards */
+.tw-ui-kpi-split {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 12px;
+  margin: 16px 0 20px;
+}
+.tw-ui-kpi-card {
+  background: #f8fafc;
+  border: 1px solid var(--tw-border);
+  border-top: 3px solid var(--tw-brand);
+  border-radius: 10px;
+  padding: 14px 16px;
+}
+.tw-ui-kpi-card.is-alt {
+  border-top-color: var(--tw-good);
+}
+.tw-ui-kpi-cond {
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: var(--tw-muted);
+  margin-bottom: 4px;
+}
+.tw-ui-kpi-big {
+  font-size: 1.55rem;
+  font-weight: 800;
+  color: var(--tw-ink);
+  letter-spacing: -0.02em;
+  font-variant-numeric: tabular-nums;
+  line-height: 1.2;
+}
+.tw-ui-kpi-note {
+  font-size: 0.8rem;
+  color: var(--tw-subtle);
+  margin-top: 4px;
+}
+
+/* Guide Figure Block */
+.tw-ui-figure {
+  margin: 18px 0 22px;
+  padding: 16px;
+  background: #ffffff;
+  border: 1px solid var(--tw-border);
+  border-radius: 10px;
+}
+.tw-ui-figure svg {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+.tw-ui-figure figcaption {
+  margin-top: 8px;
+  font-size: 0.82rem;
+  color: var(--tw-muted);
+  border-top: 1px dashed var(--tw-border);
+  padding-top: 8px;
+}
+
+/* Collapsible Formula / Details */
+.tw-ui-details {
+  border: 1px solid var(--tw-border);
+  border-radius: 8px;
+  padding: 10px 14px;
+  margin: 14px 0;
+  background: #f8fafc;
+}
+.tw-ui-details summary {
+  cursor: pointer;
+  font-weight: 700;
+  font-size: 0.9rem;
+  color: var(--tw-ink);
+}
+
+/* Hub Guide Directory 2-Column Visual Grid (breaks 52-line wall of text) */
+#guideList.tw-ui-guide-grid {
+  list-style: none;
+  padding-left: 0 !important;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 8px;
+}
+#guideList.tw-ui-guide-grid li {
+  background: #f8fafc;
+  border: 1px solid var(--tw-border);
+  border-radius: 8px;
+  padding: 10px 12px;
+  line-height: 1.45;
+  font-size: 0.86rem;
+}
+#guideList.tw-ui-guide-grid li a {
+  color: var(--tw-ink) !important;
+  font-weight: 600 !important;
+  display: block;
+}
+#guideList.tw-ui-guide-grid li a:hover {
+  color: var(--tw-brand) !important;
+}
+
+/* Calculator Primary Net Result Emphasis */
+body.tw-ui-v2.tw-ui-calc #netProfitEl {
+  font-size: 1.65rem;
+  font-weight: 800;
+}
