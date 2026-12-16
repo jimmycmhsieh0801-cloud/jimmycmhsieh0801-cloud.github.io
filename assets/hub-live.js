@@ -1,4 +1,5 @@
 'use strict';
+(function(){
 const hub=document.querySelector('#live-calcs');
 if(hub){
   const tabs=[...hub.querySelectorAll('[role=tab]')],panels=[...hub.querySelectorAll('[role=tabpanel]')];
@@ -44,3 +45,4 @@ if(hub){
   activate(0);
   update();
 }
+})();
