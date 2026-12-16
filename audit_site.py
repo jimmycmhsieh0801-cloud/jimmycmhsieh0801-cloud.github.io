@@ -26,7 +26,7 @@ for p in files:
   tag='<link rel="canonical" href="'+expected+'"/>'
   if re.search(pat,s,re.I):s=re.sub(pat,tag,s,flags=re.I)
   else:s=s.replace('</head>',tag+'</head>')
-  if expected not in locs:
+  if expected not in locs and not re.search(r'<meta[^>]*content=[\"\x27]noindex',s,re.I):
    u=ET.SubElement(root,'{'+ns['s']+'}url');ET.SubElement(u,'{'+ns['s']+'}loc').text=expected;locs.add(expected)
   if s!=p.read_text(encoding='utf-8'):p.write_text(s,encoding='utf-8')
  a=Audit();a.feed(s)
