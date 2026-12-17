@@ -1,3 +1,4 @@
+// 非冷凍方案一／二、非蝦皮小舖；5.5% 與 4% 為示例，實際分類及加收依後台填入。
 /* Taiwan Financial & Utility Hub - UI v2 (Exact-parity Hero Preview + Filter) */
 (function () {
   "use strict";
@@ -30,12 +31,12 @@
       var payFee = (s + 60) * 0.025;
       var plan = s >= 1000 ? "cap" : "pct";
       var freeShipFee = (plan === "cap" && s > 99) ? 65 : s * 0.065;
-      var totalFee = Math.round(comm + promo + payFee + freeShipFee);
+      var totalFee = Math.round(comm + promo) + Math.round(payFee) + Math.round(freeShipFee);
       var feePct = Math.round((totalFee / s) * 1000) / 10;
       var netProfit = Math.round(s - c - totalFee);
       if (netEl) netEl.textContent = "NT$ " + netProfit.toLocaleString();
       if (subEl) {
-        subEl.textContent = "售價 NT$ " + s.toLocaleString() + "｜假設成本 50%｜總抽成 NT$ " + totalFee.toLocaleString() + " (" + feePct + "%)";
+        subEl.textContent = "售價 NT$ " + s.toLocaleString() + "｜非冷凍示例：成本50%、成交5.5%、其他4%｜總抽成 NT$ " + totalFee.toLocaleString() + " (" + feePct + "%)";
       }
       if (linkEl) {
         linkEl.href = "https://jimmycmhsieh0801-cloud.github.io/tw-ecommerce-margin-calc/?sellPrice=" + s + "&costPrice=" + c + "&freeShipPlan=" + plan;
